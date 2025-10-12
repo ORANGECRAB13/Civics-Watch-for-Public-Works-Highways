@@ -1,6 +1,6 @@
 # Civic Watch - DPWH Infrastructure Tracker
 
-A Zillow-style map interface for tracking DPWH (Department of Public Works and Highways) infrastructure projects in the Philippines.
+A Map interface for tracking status, contractors, risks, etc. of DPWH (Department of Public Works and Highways) infrastructure projects in the Philippines. 
 
 ## Features
 
@@ -22,7 +22,7 @@ A Zillow-style map interface for tracking DPWH (Department of Public Works and H
 - Progress tracking and budget information
 - Contractor and timeline details
 
-### 🎨 Zillow-Inspired Design
+### 🎨 Interactive UI
 - Clean, modern interface similar to Zillow
 - Consistent color scheme and typography
 - Smooth animations and transitions
