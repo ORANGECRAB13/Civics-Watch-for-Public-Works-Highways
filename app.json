@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "civic-watch",
+    "slug": "civic-watch",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.von_viray.civicwatch",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDGcwpFO0q3BDPJWI-zF33LkuHVT4bho6Q"
+        }
+      },
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-maps",
+        {
+          "requestLocationPermission": true,
+          "locationPermission": "Allow DPWH APP to use your location"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e21511d3-10ba-409b-b857-8f447101d37e"
+      }
+    }
+  }
+}
