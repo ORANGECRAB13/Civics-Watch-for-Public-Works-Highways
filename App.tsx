@@ -15,7 +15,7 @@ import MapView, { Marker, PROVIDER_GOOGLE } from 'react-native-maps';
 
 // ✅ Remote image for markers (ensure it opens directly as an image)
 const bridgeIcon = {
-  uri: 'https://raw.githubusercontent.com/ORANGECRAB13/Civics-Watch-for-Public-Works-Highways/main/assets/bridge.png',
+  uri: 'https://raw.githubusercontent.com/ORANGECRAB13/Civics-Watch-for-Public-Works-Highways/main/assets/bridgeFinal.png',
 };
 
 export default function HomeScreen() {
@@ -138,11 +138,11 @@ export default function HomeScreen() {
         </View>
         <View style={styles.legendItem}>
           <View style={[styles.legendDot, { backgroundColor: '#FFA500' }]} />
-          <Text style={styles.legendText}>Scheduled</Text>
+          <Text style={styles.legendText}>Upcoming Projects</Text>
         </View>
         <View style={styles.legendItem}>
           <View style={[styles.legendDot, { backgroundColor: '#808080' }]} />
-          <Text style={styles.legendText}>Infrastructure</Text>
+          <Text style={styles.legendText}>Completed</Text>
         </View>
       </View>
 
